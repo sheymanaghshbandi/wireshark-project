@@ -132,32 +132,32 @@ This screenshot should show the command:
 curl.exe https://example.com
 ```
 
-![PowerShell screenshot](captures/PowerShell.png)
+![PowerShell screenshot](captures/PowerShell.jpeg)
 
 ### 2. Packet list screenshot
 This screenshot should show the TLS packet list with the important packets visible.
 
-![Packet list screenshot](captures/Packet-list.png)
+![Packet list screenshot](captures/Packet-list.jpeg)
 
 ### 3. Packet 21 screenshot
 This screenshot should show **Client Hello** and the TLS fields for Packet 21.
 
-![Packet 21 screenshot](captures/Packet-21.png)
+![Packet 21 screenshot](captures/Packet-21.jpeg)
 
 ### 4. Packet 24 screenshot
 This screenshot should show **Server Hello** and the TLS fields for Packet 24.
 
-![Packet 24 screenshot](captures/Packet-24.png)
+![Packet 24 screenshot](captures/Packet-24.jpeg)
 
 ### 5. Packet 27 screenshot
 This screenshot should show **Certificate** and/or **Certificate Status** for Packet 27.
 
-![Packet 27 screenshot](captures/Packet-27.png)
+![Packet 27 screenshot](captures/Packet-27.jpeg)
 
 ### 6. Packet 35 screenshot
 This screenshot should show **Application Data** for Packet 35.
 
-![Packet 35 screenshot](captures/Packet-35.png)
+![Packet 35 screenshot](captures/Packet-35.jpeg)
 
 ## Observations
 
@@ -170,12 +170,12 @@ This screenshot should show **Application Data** for Packet 35.
 ## Submission checklist
 
 - [ ] `README.md`
-- [ ] `captures/PowerShell.png`
-- [ ] `captures/Packet-list.png`
-- [ ] `captures/Packet-21.png`
-- [ ] `captures/Packet-24.png`
-- [ ] `captures/Packet-27.png`
-- [ ] `captures/Packet-35.png`
+- [ ] `captures/PowerShell.jpeg`
+- [ ] `captures/Packet-list.jpeg`
+- [ ] `captures/Packet-21.jpeg`
+- [ ] `captures/Packet-24.jpeg`
+- [ ] `captures/Packet-27.jpeg`
+- [ ] `captures/Packet-35.jpeg`
 - [ ] `captures/phase4-B.pcap`
 - [ ] `captures/phase4-B.pcapng`
 
